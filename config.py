@@ -19,6 +19,7 @@ max_lines_per_channel = 8
 # main.py 会依次请求这些地址，提取频道名和播放地址
 # 注：被注释掉的源暂时停用，可取消注释启用
 source_urls = [
+ "https://guovin.github.io/iptv-api/result.txt",
  "https://raw.githubusercontent.com/yhyhnk/zubo/refs/heads/main/itvlist.txt",
  "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
  "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
@@ -29,7 +30,6 @@ source_urls = [
  "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
  "https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/output/user_result.txt",
  "https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
- "https://guovin.github.io/iptv-api/result.txt",
  "https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8",
  "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all_status.m3u8",
  "https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/山东移动.m3u",
